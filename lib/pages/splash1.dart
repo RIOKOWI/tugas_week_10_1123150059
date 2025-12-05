@@ -30,8 +30,33 @@ class Splash1 extends StatelessWidget {
                         ),
                         startAngle: 5.32,
                       ),
-                      SizedBox(height: 20,),
-                      
+                      SizedBox(height: 250,),
+                      Container(
+                        padding: EdgeInsets.only(left: 10, right: 10),
+                        child: SizedBox(
+                          height: 40,
+                          width: double.infinity,
+                          child: ElevatedButton(
+                            onPressed: (){
+                            //     Navigator.push(
+                            //       context, 
+                            //       MaterialPageRoute(builder: (context) => const Splash2()),
+                            //     );
+                            }, 
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: Colors.red,
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(15)
+                              ),
+                            ),
+                            child: Text('Next',
+                            style: TextStyle(
+                              color: Colors.white
+                            ),),
+                            
+                          ),
+                        ),
+                      ),
                     ],
                   ),
                 ),
