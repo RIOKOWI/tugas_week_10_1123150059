@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864584941312",
+    "project_id": "week10project-e8b42",
+    "storage_bucket": "week10project-e8b42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864584941312:android:82e421f9015be5fb3ffde5",
+        "android_client_info": {
+          "package_name": "com.tugas_week_10_1123150059"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1JD1IIAzDv-C8-UEZ_QBnLQMZGTMgbnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
