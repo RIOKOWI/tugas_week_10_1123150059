@@ -56,21 +56,54 @@ class _LoginState extends State<Login> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+    backgroundColor: Colors.black,
       appBar: AppBar(
-        title: const Text("Login"),
-        actions: const [],
+      backgroundColor: Colors.black,
+        title: Text("NETFLIX",
+          style: TextStyle(
+            color: Colors.red,
+          ),
+        ),
+        // actions: const [],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(10.0),
         child: Column(
             children: [
               TextField(
+                style: TextStyle(
+                  color: Colors.white,
+                  fontFamily: 'Arial'
+                ),
                 controller: emailCtrl,
-                decoration: InputDecoration(labelText: 'Email'),
+                decoration: InputDecoration(
+                  labelText: 'Email',
+                  labelStyle: TextStyle(
+                    color: Colors.grey,
+                  ),
+                  hintText: 'blabla@gmail.com',
+                  hintStyle: TextStyle(
+                    fontFamily: 'Arial',
+                    color: Colors.grey,
+                  )
+                ),
               ),
               TextField(
+                style: TextStyle(
+                  color: Colors.white,
+                  fontFamily: 'Arial'
+                ),
                 controller: passCtrl,
-                decoration: InputDecoration(labelText: 'Password'),
+                decoration: InputDecoration(
+                  labelText: 'Password',
+                  labelStyle: TextStyle(
+                    color: Colors.grey,
+                  ),
+                  hintText: '***********',
+                  hintStyle: TextStyle(
+                    color: Colors.grey,
+                  )
+                ),
                 obscureText: true,
               ),
             SizedBox(height: 20,),
@@ -80,12 +113,30 @@ class _LoginState extends State<Login> {
                   color: Colors.red,
                 ), 
               ),
-              SizedBox(height: 8,),
             ],
-            ElevatedButton(
-              onPressed: _isLoading ? null : _login, 
-              child: _isLoading ? CircularProgressIndicator() : Text('LOgin')
-              )
+            SizedBox(height: 200,),
+            Padding(
+              padding: const EdgeInsets.all(1.0),
+              child: Container(
+                height: 50,
+                width: double.infinity,
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.red,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(6)
+                    )
+                  ),
+                  onPressed: _isLoading ? null : _login, 
+                  child: _isLoading ? CircularProgressIndicator() : Text('Login', 
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 20
+                    ),
+                  )
+                  ),
+              ),
+            )
             ],
         ),
       ),
