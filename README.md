@@ -1,16 +1,4 @@
-# tugas_week_10_1123150059
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## NETFLIX REFERENCE
+<img width="1366" height="768" alt="1" src="https://github.com/user-attachments/assets/2f174c46-cd52-465c-b6e6-b50d4683f57b" />
+<br>
+<img width="1366" height="768" alt="2" src="https://github.com/user-attachments/assets/90c73751-a106-4cb1-ace2-58b3ee57e218" />
