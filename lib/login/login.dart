@@ -70,6 +70,7 @@ class _LoginState extends State<Login> {
         padding: const EdgeInsets.all(10.0),
         child: Column(
             children: [
+              SizedBox(height: 180,),
               TextField(
                 style: TextStyle(
                   color: Colors.white,
@@ -85,9 +86,20 @@ class _LoginState extends State<Login> {
                   hintStyle: TextStyle(
                     fontFamily: 'Arial',
                     color: Colors.grey,
-                  )
+                  ),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(6),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10),
+                    borderSide: BorderSide(
+                      color: Colors.white,
+                      width: 4
+                    ),
+                  ),
                 ),
               ),
+              SizedBox(height: 15,),
               TextField(
                 style: TextStyle(
                   color: Colors.white,
@@ -102,7 +114,17 @@ class _LoginState extends State<Login> {
                   hintText: '***********',
                   hintStyle: TextStyle(
                     color: Colors.grey,
-                  )
+                  ),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(6),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10),
+                    borderSide: BorderSide(
+                      color: Colors.white,
+                      width: 4
+                    ),
+                  ),
                 ),
                 obscureText: true,
               ),
@@ -114,7 +136,6 @@ class _LoginState extends State<Login> {
                 ), 
               ),
             ],
-            SizedBox(height: 200,),
             Padding(
               padding: const EdgeInsets.all(1.0),
               child: Container(
