@@ -82,7 +82,10 @@ class _LoginState extends State<Login> {
               ),
               SizedBox(height: 8,),
             ],
-
+            ElevatedButton(
+              onPressed: _isLoading ? null : _login, 
+              child: _isLoading ? CircularProgressIndicator() : Text('LOgin')
+              )
             ],
         ),
       ),
