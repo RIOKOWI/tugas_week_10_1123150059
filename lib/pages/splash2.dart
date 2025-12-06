@@ -36,7 +36,7 @@ class Splash2 extends StatelessWidget {
                     ),
                     Text(
                       'C',
-                      style: TextStyle(fontSize: 33, color: Colors.red),
+                      style: TextStyle(fontSize: 34, color: Colors.red),
                     ),
                     Text(
                       'H',
