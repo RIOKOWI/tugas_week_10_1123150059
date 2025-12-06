@@ -66,8 +66,13 @@ class _LoginState extends State<Login> {
             children: [
               TextField(
                 controller: emailCtrl,
-                decoration: InputDecoration(labelText: 'Text'),
-              )
+                decoration: InputDecoration(labelText: 'Email'),
+              ),
+              TextField(
+                controller: passCtrl,
+                decoration: InputDecoration(labelText: 'Password'),
+                obscureText: true,
+              ),
             ],
         ),
       ),
