@@ -73,6 +73,16 @@ class _LoginState extends State<Login> {
                 decoration: InputDecoration(labelText: 'Password'),
                 obscureText: true,
               ),
+            SizedBox(height: 20,),
+            if(_error != null) ...[
+              Text(_error!, 
+              style: TextStyle(
+                  color: Colors.red,
+                ), 
+              ),
+              SizedBox(height: 8,),
+            ],
+
             ],
         ),
       ),
