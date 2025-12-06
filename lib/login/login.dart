@@ -58,13 +58,14 @@ class _LoginState extends State<Login> {
     return Scaffold(
     backgroundColor: Colors.black,
       appBar: AppBar(
+      automaticallyImplyLeading: false,
       backgroundColor: Colors.black,
         title: Text("NETFLIX",
           style: TextStyle(
             color: Colors.red,
+            fontSize: 30,
           ),
         ),
-        // actions: const [],
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(10.0),
