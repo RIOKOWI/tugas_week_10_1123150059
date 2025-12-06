@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tugas_week_10_1123150059/pages/splash3.dart';
 
 class Splash2 extends StatelessWidget {
   const Splash2({super.key});
@@ -13,7 +14,7 @@ class Splash2 extends StatelessWidget {
           child: Container(
             child: Column(
               children: [
-                SizedBox(height: 200),
+                SizedBox(height: 180),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -56,27 +57,32 @@ class Splash2 extends StatelessWidget {
                   ],
                 ),
                 SizedBox(height: 250),
-                Container(
-                  padding: EdgeInsets.only(left: 10, right: 10),
-                  child: SizedBox(
-                    height: 40,
-                    width: double.infinity,
-                    child: ElevatedButton(
-                      onPressed: () {
-                        //     Navigator.push(
-                        //       context,
-                        //       MaterialPageRoute(builder: (context) => const Splash2()),
-                        //     );
-                      },
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Colors.red,
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(15),
+                Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Container(
+                    padding: EdgeInsets.only(left: 10, right: 10),
+                    child: SizedBox(
+                      height: 40,
+                      width: double.infinity,
+                      child: ElevatedButton(
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const Splash3(),
+                            ),
+                          );
+                        },
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: Colors.red,
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(15),
+                          ),
                         ),
-                      ),
-                      child: Text(
-                        'Next',
-                        style: TextStyle(color: Colors.white),
+                        child: Text(
+                          'Next',
+                          style: TextStyle(color: Colors.white),
+                        ),
                       ),
                     ),
                   ),
