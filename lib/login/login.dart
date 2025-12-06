@@ -63,7 +63,12 @@ class _LoginState extends State<Login> {
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(10.0),
         child: Column(
-            children: [],
+            children: [
+              TextField(
+                controller: emailCtrl,
+                decoration: InputDecoration(labelText: 'Text'),
+              )
+            ],
         ),
       ),
     );
