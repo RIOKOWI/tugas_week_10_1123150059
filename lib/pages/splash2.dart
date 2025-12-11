@@ -36,7 +36,7 @@ class Splash2 extends StatelessWidget {
                     ),
                     Text(
                       'C',
-                      style: TextStyle(fontSize: 33, color: Colors.red),
+                      style: TextStyle(fontSize: 34, color: Colors.red),
                     ),
                     Text(
                       'H',
@@ -66,7 +66,7 @@ class Splash2 extends StatelessWidget {
                       width: double.infinity,
                       child: ElevatedButton(
                         onPressed: () {
-                          Navigator.push(
+                          Navigator.pushReplacement(
                             context,
                             MaterialPageRoute(
                               builder: (context) => const Splash3(),
